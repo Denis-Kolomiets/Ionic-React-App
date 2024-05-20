@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "start": "ionic serve",
+    "start:android": "ionic capacitor run android -l --external",
     "build": "ionic build",
     "preview": "vite preview",
     "test.e2e": "cypress run",

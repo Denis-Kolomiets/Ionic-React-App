@@ -4,6 +4,8 @@ export interface IEntry {
   id: string;
   title: string;
   description: string;
+  timestamp: number;
+  img_file: string;
 }
 
 export const toEntry = (doc: firebase.firestore.DocumentSnapshot): IEntry => {

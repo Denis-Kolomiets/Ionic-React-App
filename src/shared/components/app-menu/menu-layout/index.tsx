@@ -1,6 +1,6 @@
 import { IonBackButton, IonButtons, IonContent, IonHeader, IonIcon, IonToolbar } from '@ionic/react';
-import NavMenuService from '../../../../services/nav-menu';
-import closeIcon from '../../../../assets/image/close-icon.svg';
+import NavMenuService from '@src/services/nav-menu';
+import closeIcon from '@src/assets/image/close-icon.svg';
 import styles from './style.module.scss';
 
 interface IAppMenuLayout {
@@ -14,11 +14,11 @@ const MenuLayout: React.FC<IAppMenuLayout> = ({ children, back = true }) => {
       <IonHeader className={styles.menuHeader}>
         <IonToolbar className={styles.toolbar}>
           {back && (
-            <IonButtons slot="start">
-              <IonBackButton text="Back"></IonBackButton>
+            <IonButtons slot='start'>
+              <IonBackButton text='Back'></IonBackButton>
             </IonButtons>
           )}
-          <IonButtons slot="end" onClick={() => NavMenuService.getNavigator().popToRoot()}>
+          <IonButtons slot='end' onClick={() => NavMenuService.popToRoot()}>
             <IonIcon icon={closeIcon} className={styles.closeIcon} />
           </IonButtons>
         </IonToolbar>

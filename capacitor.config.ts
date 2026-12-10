@@ -1,11 +1,11 @@
 import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.example.daily-moments',
-  appName: 'Daily moments',
+  appId: 'com.smithysoft.ionicapp',
+  appName: 'Smithysoft app',
   webDir: 'dist',
-  server: { url: 'http://192.168.1.5:8100', cleartext: true },
-
+  bundledWebRuntime: true,
+  // server: { url: 'http://192.168.1.5:8100', cleartext: true },
   plugins: {
     SplashScreen: {
       launchAutoHide: false,
